@@ -18,32 +18,68 @@
 </head>
 <body>
 <h1>會議助手 隱私權政策</h1>
-<p class="date">最後更新：2026 年 10 月 18 日</p>
+<p class="date">最後更新：2026 年 12 月 25 日</p>
 
-<p>會議助手在你的 iPhone 上錄音、轉成逐字稿。<strong>我們不收集任何資料</strong>，也沒有伺服器可以收。</p>
+<p>會議助手在你的手機上錄音、轉成逐字稿。你也可以選擇把逐字稿和文件送到自己的 GitHub 或 iCloud，做成知識庫。我們沒有伺服器接收你的內容，也不會把你的內容用在任何地方。</p>
 
 <h2>錄音與逐字稿</h2>
 <ul>
-  <li>錄音、逐字稿、會議草稿都在你的 iPhone 上產生、存在你的 iPhone 上，不會上傳。</li>
-  <li>講者聲紋與與會名單只存在你的 iPhone 上。</li>
+  <li>錄音、轉文字、分辨講者、離線 AI 的會議草稿，都在你的手機上處理。</li>
+  <li>App 不會上傳錄音。</li>
+  <li>逐字稿和文件存在你的手機上，除非你自己分享或送出。</li>
+  <li>如果你開了 iPhone 的 iCloud 備份，App 裡的資料可能會跟其他 App 一起由 Apple 備份。</li>
   <li>你按「分享」時，檔案交給你選的 App（郵件、LINE 等），之後由那個 App 處理。</li>
 </ul>
 
-<h2>網路連線</h2>
+<h2>知識庫（選用，預設關閉）</h2>
+<p>手機 Claude：你選了這個方式、登入 GitHub 並按「送出」時：</p>
 <ul>
-  <li>App 只在你按了下載時，從 Hugging Face 下載離線 AI 模型。下載不會帶上你的任何資料。</li>
-  <li>語音辨識用的是 Apple 內建、在手機上執行的功能；第一次使用某個語言時，iOS 可能會向 Apple 下載該語言的語音資料。</li>
+  <li>那一份逐字稿，或文件、照片轉成的文字，會送到你自己選的 GitHub 私人 repo。逐字稿裡會有你取的講者名字。</li>
+  <li>PDF、照片等原始檔和逐字稿的備份，會放進你自己 iCloud 雲碟裡的會議助手資料夾。可以在設定關掉，並刪除已經備份的。</li>
+  <li>你在自己的 Claude 帳號建立的排程會讀取那個 repo，由 Anthropic 依照你跟他們的約定處理。App 不會連到 Anthropic，也不會要你的 Claude 密碼。</li>
+  <li>送到 GitHub 的檔案刪除後，仍會留在 repo 的歷史紀錄裡。要完全移除，請刪除整個 repo。</li>
+</ul>
+<p>我的電腦：你按「送出」時，逐字稿或原始檔會放進你選的 iCloud 雲碟資料夾，由你電腦上的程式處理。</p>
+
+<h2>GitHub 登入（選用）</h2>
+<ul>
+  <li>登入後，App 會連到 GitHub，用來建立你要的 repo、送出你選的內容、查看整理進度、下載你加入的 LLM Wiki。沒有登入就不會連到 GitHub。</li>
+  <li>登入憑證只存在這支手機的鑰匙圈，不會傳給我們。在 App 裡登出就會刪除；要刪除 App 時，請先登出。</li>
+  <li>App 能存取哪些 repo，由你在 GitHub 的頁面上決定。</li>
+  <li>GitHub 讓開發者可以查詢哪些帳號安裝了 App。我們不會用它讀取你的 repo。</li>
+  <li>要完全收回權限：到 GitHub 的 Settings › Applications，在「Installed GitHub Apps」解除安裝，並在「Authorized GitHub Apps」撤銷授權。</li>
+  <li>在 App 裡按「問 Claude」，會打開 Claude 並帶上你的 repo 名稱，不會帶上內容。</li>
+</ul>
+
+<h2>聲紋與與會名單</h2>
+<ul>
+  <li>聲紋是用來認出講者的聲音特徵，在你的手機上產生。</li>
+  <li>預設只存在你的手機上。你打開同步時，聲紋和名單會放進你自己的 iCloud 或你選的雲端資料夾，讓你的其他裝置使用。不會送上 GitHub，也不會傳給我們。</li>
+  <li>你可以隨時在 App 裡刪除聲紋、關掉同步。</li>
+  <li>錄音或幫別人建立聲紋之前，請先取得對方同意。</li>
+</ul>
+
+<h2>其他網路連線</h2>
+<ul>
+  <li>你按了下載時，App 會從 Hugging Face 下載離線 AI 模型。下載不會帶上你的錄音、逐字稿或文件。</li>
+  <li>第一次使用某個語言時，iOS 可能會向 Apple 下載該語言的語音資料。</li>
+</ul>
+
+<h2>保存與刪除</h2>
+<ul>
+  <li>錄音超過你設定的保留期會自動刪除（預設 12 個月，可以改成永不刪除）；還沒有逐字稿或還沒送出的會先留著。逐字稿會留到你自己刪除。</li>
+  <li>刪除 App 會刪掉手機上的錄音、逐字稿和聲紋。已經送到 GitHub 或 iCloud 的內容不會跟著刪，請到那裡刪除。</li>
 </ul>
 
 <h2>回報問題與閃退紀錄</h2>
 <ul>
-  <li>你在 App 裡按「意見與問題回報」，會打開你的郵件 App。要不要寄、附什麼，都由你決定。</li>
+  <li>你按「意見與問題回報」，會打開你的郵件 App。要不要寄、附什麼，都由你決定。</li>
   <li>附件只含時間、數字與程式的紀錄，不含錄音、逐字稿與會議名稱。</li>
-  <li>若你在 iPhone 設定裡同意「與 App 開發者分享」，Apple 會把匿名的閃退資料提供給開發者。這由 Apple 處理，可以隨時關掉。</li>
+  <li>若你在 iPhone 設定裡同意「與 App 開發者分享」，Apple 會把閃退資料提供給開發者。這由 Apple 處理，可以隨時關掉。</li>
 </ul>
 
 <h2>追蹤與廣告</h2>
-<p>沒有廣告、沒有追蹤、沒有分析工具、沒有第三方 SDK 收集資料。</p>
+<p>沒有廣告、沒有追蹤、沒有分析工具。</p>
 
 <h2>聯絡</h2>
 <p>有問題請在 App 的「設定 › 關於 › 意見與問題回報」寫信給我們。</p>
@@ -51,32 +87,68 @@
 <hr>
 
 <h1 lang="en">Notetaker Privacy Policy</h1>
-<p class="date" lang="en">Last updated: October 18, 2026</p>
+<p class="date" lang="en">Last updated: December 25, 2026</p>
 <div lang="en">
-<p>Notetaker records meetings and turns them into transcripts on your iPhone. <strong>We collect no data</strong>, and we have no server to collect it.</p>
+<p>Notetaker records meetings and turns them into transcripts on your phone. You can also choose to send transcripts and documents to your own GitHub or iCloud to build a knowledge base. We have no server that receives your content, and we do not use your content for anything.</p>
 
 <h2>Recordings and transcripts</h2>
 <ul>
-  <li>Recordings, transcripts and meeting drafts are made on your iPhone and stay there. Nothing is uploaded.</li>
-  <li>Speaker voiceprints and attendee lists are stored only on your iPhone.</li>
+  <li>Recording, transcription, speaker identification and offline AI meeting drafts all run on your phone.</li>
+  <li>The app never uploads recordings.</li>
+  <li>Transcripts and documents stay on your phone unless you share or send them.</li>
+  <li>If you use iCloud Backup, Apple may back up the app's data along with your other apps.</li>
   <li>When you tap Share, the file goes to the app you pick (Mail, Messages and so on), which handles it from then on.</li>
 </ul>
 
-<h2>Network</h2>
+<h2>Knowledge base (optional, off by default)</h2>
+<p>Claude on phone: when you choose this option, sign in to GitHub and tap Send:</p>
 <ul>
-  <li>The app connects only when you choose to download an offline AI model from Hugging Face. No personal data is sent.</li>
-  <li>Speech recognition uses Apple's on-device feature. The first time you use a language, iOS may download that language's speech assets from Apple.</li>
+  <li>The text of that transcript, document or photo goes to the private GitHub repository you selected. Transcripts include the speaker names you entered.</li>
+  <li>Original files such as PDFs and photos, and a copy of each transcript, go to the Notetaker folder in your own iCloud Drive. You can turn this off in Settings and delete the existing backups.</li>
+  <li>The scheduled task you create in your own Claude account reads that repository. Anthropic handles it under your agreement with them. The app does not connect to Anthropic and never asks for your Claude password.</li>
+  <li>Files deleted from GitHub stay in the repository's history. To remove them completely, delete the repository.</li>
+</ul>
+<p>My computer: when you tap Send, the transcript or original file goes to the iCloud Drive folder you chose, where software on your computer processes it.</p>
+
+<h2>GitHub sign-in (optional)</h2>
+<ul>
+  <li>After you sign in, the app connects to GitHub to create a repository if you ask for one, send what you choose, check progress, and download the LLM Wikis you added. If you do not sign in, the app does not connect to GitHub.</li>
+  <li>Your sign-in token is stored only in this phone's Keychain and is never sent to us. Signing out in the app deletes it, so please sign out before you delete the app.</li>
+  <li>You decide on GitHub's page which repositories the app can access.</li>
+  <li>GitHub lets a developer look up which accounts have installed an app. We do not use this to read your repositories.</li>
+  <li>To remove access completely, go to Settings › Applications on GitHub. Uninstall the app under "Installed GitHub Apps" and revoke it under "Authorized GitHub Apps".</li>
+  <li>The Ask Claude button opens Claude with the name of your repository. It does not include any content.</li>
+</ul>
+
+<h2>Voiceprints and attendee lists</h2>
+<ul>
+  <li>A voiceprint is a set of voice features used to recognize a speaker. It is created on your phone.</li>
+  <li>By default it stays on your phone. If you turn on sync, voiceprints and names go to your own iCloud or a cloud folder you choose, so your other devices can use them. They are never sent to GitHub or to us.</li>
+  <li>You can delete voiceprints and turn off sync in the app at any time.</li>
+  <li>Please get people's consent before you record them or save their voiceprint.</li>
+</ul>
+
+<h2>Other network connections</h2>
+<ul>
+  <li>When you tap download, the app downloads an offline AI model from Hugging Face. The request does not include your recordings, transcripts or documents.</li>
+  <li>The first time you use a language, iOS may download that language's speech assets from Apple.</li>
+</ul>
+
+<h2>Keeping and deleting data</h2>
+<ul>
+  <li>Recordings are deleted automatically after the period you set (12 months by default, or never). Recordings without a transcript, or still waiting to be sent, are kept. Transcripts stay until you delete them.</li>
+  <li>Deleting the app deletes the recordings, transcripts and voiceprints on your phone. Anything already sent to GitHub or iCloud stays there until you delete it.</li>
 </ul>
 
 <h2>Problem reports and crash logs</h2>
 <ul>
-  <li>Feedback opens your email app. You decide whether to send and what to attach.</li>
+  <li>Feedback opens your email app. You decide whether to send it and what to attach.</li>
   <li>Attachments contain only times, numbers and app logs. They never contain audio, transcripts or meeting names.</li>
-  <li>If you turn on "Share With App Developers" in iPhone Settings, Apple provides anonymous crash data to the developer. Apple handles this, and you can turn it off at any time.</li>
+  <li>If you turn on "Share With App Developers" in iPhone Settings, Apple provides crash data to the developer. Apple handles this, and you can turn it off at any time.</li>
 </ul>
 
 <h2>Tracking and ads</h2>
-<p>No ads, no tracking, no analytics, and no third-party SDKs that collect data.</p>
+<p>No ads, no tracking and no analytics.</p>
 
 <h2>Contact</h2>
 <p>In the app, go to Settings › About › Feedback.</p>
